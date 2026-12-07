@@ -1,7 +1,8 @@
 name: Audit research evidence files
 on:
   push:
-    branches: ['portfolio/**']
+    branches: [main, 'portfolio/**']
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,3 +19,4 @@ jobs:
         with:
           name: research-evidence-audit
           path: results/
+          if-no-files-found: error
