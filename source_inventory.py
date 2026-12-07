@@ -10,7 +10,7 @@ def inventory(root=ROOT):
     for p in sorted(root.rglob("*.pdf")):
         if ".git" in p.parts:continue
         groups[hashlib.sha256(p.read_bytes()).hexdigest()].append(str(p.relative_to(root)))
-    return {"pdf_files":sum(map(len,groups.values())),"distinct_pdf_content":len(groups),"duplicate_groups":[v for v in groups.values() if len(v)>1]}
+    return {"pdf_files":sum(map(len,groups.values())),"distinct_pdf_content":len(groups),"duplicate_group_sizes":[len(v) for v in groups.values() if len(v)>1]}
 def text_paragraphs(path):
     with ZipFile(path) as z:xml=ET.fromstring(z.read("word/document.xml"))
     ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
@@ -21,7 +21,3 @@ if __name__=="__main__":
     report["review_paragraph_count"]=len(paras)
     (out/"inventory.json").write_text(json.dumps(report,indent=2)+"\n")
     print(json.dumps(report,indent=2))
-    for p in paras:
-        if not any(s in p.lower() for s in ["student","university","registration","email","onyiriuba"]):
-            if any(s in p.lower() for s in ["research","method","predict","model","data","football","reference"]):
-                print("REVIEW_EXCERPT",p[:350])
