@@ -20,4 +20,16 @@ class Tests(unittest.TestCase):
         self.assertEqual(sum(x["support"] for x in r["figure3_classes"]),280)
         self.assertEqual(sum(x["predicted"] for x in r["figure3_classes"]),280)
         self.assertAlmostEqual(r["figure3_classes"][1]["recall"],62/79)
+    def test_published_points(self):
+        r=analyse(self.source)
+        self.assertEqual(r["actual_total"],1030)
+        self.assertEqual(r["predicted_total"],1136)
+        self.assertAlmostEqual(r["table_rmse"],8.955445270895245)
+        self.assertAlmostEqual(r["table_mae"],7.1)
+    def test_matrix_structure(self):
+        import csv
+        with (ROOT/"data/evidence_matrix.csv").open() as f:rows=list(csv.DictReader(f))
+        self.assertEqual(len(rows),5)
+        self.assertEqual(len({r["id"] for r in rows}),5)
+        self.assertTrue(all(all(v.strip() for v in r.values()) for r in rows))
 if __name__=="__main__":unittest.main()
