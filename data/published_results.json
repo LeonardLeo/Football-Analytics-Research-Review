@@ -1,0 +1,321 @@
+{
+  "paper": "Chazan-Pantzalis and Tjortjis, Sports Analytics for Football League Table and Player Performance Prediction",
+  "source_url": "https://ihu.edu.gr/tjortjis/Sports%20Analytics%20for%20Football%20League%20Table%20and%20Player%20Performance%20Prediction%20CR.pdf",
+  "table_results": [
+    {
+      "league": "Premier League",
+      "model": "Naive Bayes",
+      "accuracy_percent": 55,
+      "points_rmse": 17
+    },
+    {
+      "league": "Premier League",
+      "model": "Decision Tree",
+      "accuracy_percent": 45,
+      "points_rmse": 12.9
+    },
+    {
+      "league": "Premier League",
+      "model": "Random Forest",
+      "accuracy_percent": 56,
+      "points_rmse": 14.3
+    },
+    {
+      "league": "Premier League",
+      "model": "KNN",
+      "accuracy_percent": 48,
+      "points_rmse": 15.3
+    },
+    {
+      "league": "Premier League",
+      "model": "SVM RBF",
+      "accuracy_percent": 54,
+      "points_rmse": 18.2
+    },
+    {
+      "league": "Premier League",
+      "model": "SVM polynomial",
+      "accuracy_percent": 57,
+      "points_rmse": 11
+    },
+    {
+      "league": "Premier League",
+      "model": "XGBoost",
+      "accuracy_percent": 52,
+      "points_rmse": 17.3
+    },
+    {
+      "league": "La Liga",
+      "model": "Naive Bayes",
+      "accuracy_percent": 47,
+      "points_rmse": 23.7
+    },
+    {
+      "league": "La Liga",
+      "model": "Decision Tree",
+      "accuracy_percent": 39,
+      "points_rmse": 14.9
+    },
+    {
+      "league": "La Liga",
+      "model": "Random Forest",
+      "accuracy_percent": 48,
+      "points_rmse": 17.7
+    },
+    {
+      "league": "La Liga",
+      "model": "KNN",
+      "accuracy_percent": 46,
+      "points_rmse": 13.3
+    },
+    {
+      "league": "La Liga",
+      "model": "SVM RBF",
+      "accuracy_percent": 51,
+      "points_rmse": 13.8
+    },
+    {
+      "league": "La Liga",
+      "model": "SVM polynomial",
+      "accuracy_percent": 47,
+      "points_rmse": 9
+    },
+    {
+      "league": "La Liga",
+      "model": "XGBoost",
+      "accuracy_percent": 45,
+      "points_rmse": 17.4
+    },
+    {
+      "league": "Serie A",
+      "model": "Naive Bayes",
+      "accuracy_percent": 53,
+      "points_rmse": 19.7
+    },
+    {
+      "league": "Serie A",
+      "model": "Decision Tree",
+      "accuracy_percent": 41,
+      "points_rmse": 11.3
+    },
+    {
+      "league": "Serie A",
+      "model": "Random Forest",
+      "accuracy_percent": 40,
+      "points_rmse": 14.4
+    },
+    {
+      "league": "Serie A",
+      "model": "KNN",
+      "accuracy_percent": 47,
+      "points_rmse": 14.7
+    },
+    {
+      "league": "Serie A",
+      "model": "SVM RBF",
+      "accuracy_percent": 52,
+      "points_rmse": 19
+    },
+    {
+      "league": "Serie A",
+      "model": "SVM polynomial",
+      "accuracy_percent": 50,
+      "points_rmse": 12.2
+    },
+    {
+      "league": "Serie A",
+      "model": "XGBoost",
+      "accuracy_percent": 42,
+      "points_rmse": 14.5
+    },
+    {
+      "league": "Ligue 1",
+      "model": "Naive Bayes",
+      "accuracy_percent": 42,
+      "points_rmse": 28.2
+    },
+    {
+      "league": "Ligue 1",
+      "model": "Decision Tree",
+      "accuracy_percent": 39,
+      "points_rmse": 17.6
+    },
+    {
+      "league": "Ligue 1",
+      "model": "Random Forest",
+      "accuracy_percent": 45,
+      "points_rmse": 24.8
+    },
+    {
+      "league": "Ligue 1",
+      "model": "KNN",
+      "accuracy_percent": 39,
+      "points_rmse": 20.9
+    },
+    {
+      "league": "Ligue 1",
+      "model": "SVM RBF",
+      "accuracy_percent": 43,
+      "points_rmse": 22.2
+    },
+    {
+      "league": "Ligue 1",
+      "model": "SVM polynomial",
+      "accuracy_percent": 43,
+      "points_rmse": 17.3
+    },
+    {
+      "league": "Ligue 1",
+      "model": "XGBoost",
+      "accuracy_percent": 44,
+      "points_rmse": 21.8
+    }
+  ],
+  "figure2": [
+    {
+      "rank": 1,
+      "team": "Barcelona",
+      "actual": 87,
+      "predicted": 83
+    },
+    {
+      "rank": 2,
+      "team": "Atletico Madrid",
+      "actual": 76,
+      "predicted": 75
+    },
+    {
+      "rank": 3,
+      "team": "Real Madrid",
+      "actual": 68,
+      "predicted": 64
+    },
+    {
+      "rank": 4,
+      "team": "Valencia",
+      "actual": 61,
+      "predicted": 58
+    },
+    {
+      "rank": 5,
+      "team": "Sevilla",
+      "actual": 59,
+      "predicted": 57
+    },
+    {
+      "rank": 6,
+      "team": "Getafe",
+      "actual": 59,
+      "predicted": 57
+    },
+    {
+      "rank": 7,
+      "team": "Espanyol",
+      "actual": 53,
+      "predicted": 51
+    },
+    {
+      "rank": 8,
+      "team": "Athletic Bilbao",
+      "actual": 53,
+      "predicted": 54
+    },
+    {
+      "rank": 9,
+      "team": "Real Sociedad",
+      "actual": 50,
+      "predicted": 54
+    },
+    {
+      "rank": 10,
+      "team": "Real Betis",
+      "actual": 50,
+      "predicted": 57
+    },
+    {
+      "rank": 11,
+      "team": "Alaves",
+      "actual": 50,
+      "predicted": 51
+    },
+    {
+      "rank": 12,
+      "team": "Eibar",
+      "actual": 47,
+      "predicted": 57
+    },
+    {
+      "rank": 13,
+      "team": "Leganes",
+      "actual": 45,
+      "predicted": 54
+    },
+    {
+      "rank": 14,
+      "team": "Villarreal",
+      "actual": 44,
+      "predicted": 55
+    },
+    {
+      "rank": 15,
+      "team": "Levante",
+      "actual": 44,
+      "predicted": 51
+    },
+    {
+      "rank": 16,
+      "team": "Celta Vigo",
+      "actual": 41,
+      "predicted": 57
+    },
+    {
+      "rank": 17,
+      "team": "Valladolid",
+      "actual": 41,
+      "predicted": 51
+    },
+    {
+      "rank": 18,
+      "team": "Girona",
+      "actual": 37,
+      "predicted": 51
+    },
+    {
+      "rank": 19,
+      "team": "Huesca",
+      "actual": 33,
+      "predicted": 49
+    },
+    {
+      "rank": 20,
+      "team": "Vallecano",
+      "actual": 32,
+      "predicted": 50
+    }
+  ],
+  "figure3": {
+    "labels": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        29,
+        35,
+        12
+      ],
+      [
+        6,
+        62,
+        11
+      ],
+      [
+        5,
+        8,
+        112
+      ]
+    ],
+    "reported_prose_percent": 70
+  }
+}

@@ -1,0 +1,10 @@
+from pathlib import Path
+from PIL import Image
+from io import BytesIO
+import base64
+for p in sorted(Path("results").glob("*.png")):
+    with Image.open(p) as im:
+        assert im.width>800 and im.height>450
+        im.thumbnail((1500,1000));b=BytesIO();im.convert("RGB").save(b,format="JPEG",quality=86)
+        s=base64.b64encode(b.getvalue()).decode()
+        for i in range(0,len(s),6000):print(f"CHART_{p.stem}_{i//6000} "+s[i:i+6000],flush=True)

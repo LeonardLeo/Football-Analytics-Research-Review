@@ -1,0 +1,88 @@
+{
+  "league_comparisons": [
+    {
+      "league": "Premier League",
+      "accuracy_winner": "SVM polynomial",
+      "accuracy_percent": 57,
+      "rmse_winner": "SVM polynomial",
+      "points_rmse": 11,
+      "same_winner": true
+    },
+    {
+      "league": "La Liga",
+      "accuracy_winner": "SVM RBF",
+      "accuracy_percent": 51,
+      "rmse_winner": "SVM polynomial",
+      "points_rmse": 9,
+      "same_winner": false
+    },
+    {
+      "league": "Serie A",
+      "accuracy_winner": "Naive Bayes",
+      "accuracy_percent": 53,
+      "rmse_winner": "Decision Tree",
+      "points_rmse": 11.3,
+      "same_winner": false
+    },
+    {
+      "league": "Ligue 1",
+      "accuracy_winner": "Random Forest",
+      "accuracy_percent": 45,
+      "rmse_winner": "SVM polynomial",
+      "points_rmse": 17.3,
+      "same_winner": false
+    }
+  ],
+  "table_rmse": 8.955445270895245,
+  "table_mae": 7.1,
+  "table_mean_signed_error": 5.3,
+  "rank_bands": [
+    {
+      "ranks": "1–5",
+      "mean_signed_error": -2.8,
+      "mae": 2.8
+    },
+    {
+      "ranks": "6–10",
+      "mean_signed_error": 1.6,
+      "mae": 3.2
+    },
+    {
+      "ranks": "11–15",
+      "mean_signed_error": 7.6,
+      "mae": 7.6
+    },
+    {
+      "ranks": "16–20",
+      "mean_signed_error": 14.8,
+      "mae": 14.8
+    }
+  ],
+  "actual_total": 1030,
+  "predicted_total": 1136,
+  "figure3_accuracy": 0.725,
+  "figure3_n": 280,
+  "figure3_classes": [
+    {
+      "label": "-1",
+      "support": 76,
+      "predicted": 40,
+      "recall": 0.3815789473684211,
+      "precision": 0.725
+    },
+    {
+      "label": "0",
+      "support": 79,
+      "predicted": 105,
+      "recall": 0.7848101265822784,
+      "precision": 0.5904761904761905
+    },
+    {
+      "label": "1",
+      "support": 125,
+      "predicted": 135,
+      "recall": 0.896,
+      "precision": 0.8296296296296296
+    }
+  ]
+}
