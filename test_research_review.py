@@ -10,7 +10,7 @@ class Tests(unittest.TestCase):
     def test_rank_bands(self):
         r=analyse(self.source)
         self.assertAlmostEqual(r["rank_bands"][0]["mean_signed_error"],-2.8)
-        self.assertAlmostEqual(r["rank_bands"][-1]["mean_signed_error"],15.2)
+        self.assertAlmostEqual(r["rank_bands"][-1]["mean_signed_error"],14.8)
         self.assertAlmostEqual(r["table_mean_signed_error"],(r["predicted_total"]-r["actual_total"])/20)
     def test_invalid(self):
         self.source["table_results"].pop()

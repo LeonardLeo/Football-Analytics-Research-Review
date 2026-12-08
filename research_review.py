@@ -42,7 +42,7 @@ def render(source,summary,out):
     fig.text(.07,.865,"The score depends on what is being measured",fontsize=24,color=ink,weight="bold",family="serif")
     fig.text(.07,.81,"Secondary calculations from Chazan-Pantzalis & Tjortjis, Tables 1–4 and Figures 2–3.",fontsize=11,color=ink)
     ax=fig.add_axes([.09,.29,.52,.43],facecolor=bg)
-    teams=source["figure2"];e=[r["predicted"]-r["actual"] for r in teams]
+    teams=sorted(source["figure2"],key=lambda r:r["rank"]);e=[r["predicted"]-r["actual"] for r in teams]
     ax.bar(range(1,21),e,color=[rust if x>0 else blue for x in e],width=.75)
     ax.axhline(0,color=ink,lw=1);ax.set_xticks([1,5,10,15,20]);ax.set(xlabel="Actual La Liga finishing position",ylabel="Predicted minus actual points")
     ax.set_title("A.  Error across the 2018–19 league table",loc="left",fontsize=13,weight="bold",color=ink)
@@ -62,7 +62,7 @@ def render(source,summary,out):
     fig=plt.figure(figsize=(12,5.4),facecolor="#fff")
     fig.text(.07,.93,"FORECAST DESIGN",fontsize=11,color=rust,weight="bold",family="serif")
     fig.text(.07,.84,"The information cutoff defines the question",fontsize=24,color=ink,weight="bold",family="serif")
-    ax=fig.add_axes([.08,.23,.85,.46]);ax.set_xlim(0,10);ax.set_ylim(0,3);ax.axis("off")
+    ax=fig.add_axes([.08,.23,.85,.46]);ax.set_xlim(0,11.3);ax.set_ylim(0,3);ax.axis("off")
     for y,label,cut,tail in [(2.35,"Pre-season",3,"Full future season"),(1.4,"In-season",5,"Remaining matches"),(.45,"Retrospective",8.4,"Describe completed period")]:
         ax.text(0,y,label,va="center",weight="bold",fontsize=12,color=ink)
         ax.plot([2,cut],[y,y],color=blue,lw=12,solid_capstyle="butt")
